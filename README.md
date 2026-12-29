@@ -34,11 +34,11 @@
 
 | Plataforma | Versión | Fecha | Formato | Tamaño | Enlace de Descarga |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| 📱 **Android** | `v0.3.1` | 23/Dic/2026 | `.apk` | ~66.9 MB | [📥 **cuentiva-mobile-v0.3.1.apk**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-mobile-v0.3.1.apk) |
-| 🐧 **Linux Desktop** | `v0.3.1` | 23/Dic/2026 | `.tar.gz` (x64) | ~13.2 MB | [📥 **cuentiva-desktop-linux-x64-v0.3.1.tar.gz**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-desktop-linux-x64-v0.3.1.tar.gz) |
-| 🪟 **Windows Desktop** | `v0.3.1` | 23/Dic/2026 | `.zip` (x64) | ~16.3 MB | [📥 **cuentiva-desktop-windows-x64-v0.3.1.zip**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-desktop-windows-x64-v0.3.1.zip) |
-| 🌐 **Aplicación Web** | `v0.3.1` | 23/Dic/2026 | `PWA / Web` | En línea | [🚀 **Abrir Cuentiva Web (PWA)**](https://cuentiva.pages.dev) |
-| 📄 **Verificación** | `v0.3.1` | 23/Dic/2026 | `.txt` | 312 B | [📄 **SHA256SUMS.txt**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/SHA256SUMS.txt) |
+| 📱 **Android** | `v0.3.1` | 29/Dic/2026 | `.apk` | ~67.7 MB | [📥 **cuentiva-mobile-v0.3.1.apk**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-mobile-v0.3.1.apk) |
+| 🐧 **Linux Desktop** | `v0.3.1` | 29/Dic/2026 | `.tar.gz` (x64) | ~13.3 MB | [📥 **cuentiva-desktop-linux-x64-v0.3.1.tar.gz**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-desktop-linux-x64-v0.3.1.tar.gz) |
+| 🪟 **Windows Desktop** | `v0.3.1` | 29/Dic/2026 | `.zip` (x64) | ~16.4 MB | [📥 **cuentiva-desktop-windows-x64-v0.3.1.zip**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-desktop-windows-x64-v0.3.1.zip) |
+| 🌐 **Aplicación Web** | `v0.3.1` | 29/Dic/2026 | `PWA / Web` | En línea | [🚀 **Abrir Cuentiva Web (PWA)**](https://cuentiva.pages.dev) |
+| 📄 **Verificación** | `v0.3.1` | 29/Dic/2026 | `.txt` | 312 B | [📄 **SHA256SUMS.txt**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/SHA256SUMS.txt) |
 
 ---
 
@@ -52,9 +52,9 @@ sha256sum -c SHA256SUMS.txt
 
 **Hashes Oficiales:**
 ```text
-75b1ac975f6c64138aa12798baaca85395e08cc635881c5d41595d65a274f299  ./cuentiva-desktop-linux-x64-v0.3.1.tar.gz
-004d242e04ea084856a7478bb01070f4512e11ef698bac8f65dcd742380909f2  ./cuentiva-desktop-windows-x64-v0.3.1.zip
-32c99670751374953f39f8a89ba1ecce427fc744f276bab6acbd59b4df69cbb0  ./cuentiva-mobile-v0.3.1.apk
+672c83a0cfcf981c9c1918250fe62fa99a44f4c8a2bf31f27cca1551e9feb578  ./cuentiva-desktop-linux-x64-v0.3.1.tar.gz
+a8ca0209bf56e3f263eb8a5ef987940c7cc3a55ba43b715d94924c23f95fed32  ./cuentiva-desktop-windows-x64-v0.3.1.zip
+53d989640a707cc9b01100f1b7c67f1d6678414d1df7575eaf52064f50168598  ./cuentiva-mobile-v0.3.1.apk
 ```
 
 ---
