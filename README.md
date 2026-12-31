@@ -52,9 +52,9 @@ sha256sum -c SHA256SUMS.txt
 
 **Hashes Oficiales:**
 ```text
-cb3dfaba21616393e6b9dd13e654c26fca7c1ca1c4a6579429aace029c92871c  ./cuentiva-desktop-linux-x64-v0.3.1.tar.gz
-89173b6ae4e432b77af1804aa169e0df3efecb60b6b59e33db8c539d186bc7e3  ./cuentiva-desktop-windows-x64-v0.3.1.zip
-6646acc0993ddcd03e7edf73fdc985148e6320642e2af256a6bda92c8c3ab5a5  ./cuentiva-mobile-v0.3.1.apk
+7f96c744f7ac5a16b8917900d0235d151430d9d45d723667022b9d3014b77866  ./cuentiva-desktop-linux-x64-v0.3.1.tar.gz
+38641f53787755c986fe931684fa9e8cde988d5d4840fb3d46900f01c48f7b0d  ./cuentiva-desktop-windows-x64-v0.3.1.zip
+65492bb24e75b9e494fd1f1b04de815d99135b491de3c154b370e0a00604f68d  ./cuentiva-mobile-v0.3.1.apk
 ```
 
 ---
