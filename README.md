@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cuentiva/Cuentiva-platform/releases/tag/v0.3.1">
-    <img src="https://img.shields.io/badge/Versión-v0.3.1-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Versión v1.0.0" />
+  <a href="https://github.com/Cuentiva/Cuentiva-platform/releases/tag/v0.3.2">
+    <img src="https://img.shields.io/badge/Versión-v0.3.2-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Versión v1.0.0" />
   </a>
   <img src="https://img.shields.io/badge/Plataformas-Android%20%7C%20Linux%20%7C%20Windows-007ACC?style=for-the-badge" alt="Plataformas" />
   <img src="https://img.shields.io/badge/Seguridad-TLS%20%2F%20AES-blueviolet?style=for-the-badge" alt="Seguridad" />
@@ -30,15 +30,15 @@
 
 ---
 
-## 📦 Descargas Oficiales (Versión Oficial v0.3.1)
+## 📦 Descargas Oficiales (Versión Oficial v0.3.2)
 
 | Plataforma | Versión | Fecha | Formato | Tamaño | Enlace de Descarga |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| 📱 **Android** | `v0.3.1` | 31/Dic/2026 | `.apk` | ~68.0 MB | [📥 **cuentiva-mobile-v0.3.1.apk**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-mobile-v0.3.1.apk) |
-| 🐧 **Linux Desktop** | `v0.3.1` | 31/Dic/2026 | `.tar.gz` (x64) | ~13.3 MB | [📥 **cuentiva-desktop-linux-x64-v0.3.1.tar.gz**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-desktop-linux-x64-v0.3.1.tar.gz) |
-| 🪟 **Windows Desktop** | `v0.3.1` | 31/Dic/2026 | `.zip` (x64) | ~16.4 MB | [📥 **cuentiva-desktop-windows-x64-v0.3.1.zip**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/cuentiva-desktop-windows-x64-v0.3.1.zip) |
-| 🌐 **Aplicación Web** | `v0.3.1` | 31/Dic/2026 | `PWA / Web` | En línea | [🚀 **Abrir Cuentiva Web (PWA)**](https://cuentiva.pages.dev) |
-| 📄 **Verificación** | `v0.3.1` | 31/Dic/2026 | `.txt` | 312 B | [📄 **SHA256SUMS.txt**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.1/SHA256SUMS.txt) |
+| 📱 **Android** | `v0.3.2` | 01/Ene/2027 | `.apk` | ~68.0 MB | [📥 **cuentiva-mobile-v0.3.2.apk**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.2/cuentiva-mobile-v0.3.2.apk) |
+| 🐧 **Linux Desktop** | `v0.3.2` | 01/Ene/2027 | `.tar.gz` (x64) | ~13.3 MB | [📥 **cuentiva-desktop-linux-x64-v0.3.2.tar.gz**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.2/cuentiva-desktop-linux-x64-v0.3.2.tar.gz) |
+| 🪟 **Windows Desktop** | `v0.3.2` | 01/Ene/2027 | `.zip` (x64) | ~16.4 MB | [📥 **cuentiva-desktop-windows-x64-v0.3.2.zip**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.2/cuentiva-desktop-windows-x64-v0.3.2.zip) |
+| 🌐 **Aplicación Web** | `v0.3.2` | 01/Ene/2027 | `PWA / Web` | En línea | [🚀 **Abrir Cuentiva Web (PWA)**](https://cuentiva.pages.dev) |
+| 📄 **Verificación** | `v0.3.2` | 01/Ene/2027 | `.txt` | 312 B | [📄 **SHA256SUMS.txt**](https://github.com/Cuentiva/Cuentiva-platform/releases/download/v0.3.2/SHA256SUMS.txt) |
 
 ---
 
@@ -52,9 +52,9 @@ sha256sum -c SHA256SUMS.txt
 
 **Hashes Oficiales:**
 ```text
-7f96c744f7ac5a16b8917900d0235d151430d9d45d723667022b9d3014b77866  ./cuentiva-desktop-linux-x64-v0.3.1.tar.gz
-38641f53787755c986fe931684fa9e8cde988d5d4840fb3d46900f01c48f7b0d  ./cuentiva-desktop-windows-x64-v0.3.1.zip
-65492bb24e75b9e494fd1f1b04de815d99135b491de3c154b370e0a00604f68d  ./cuentiva-mobile-v0.3.1.apk
+a5d2d59339900cc8c5b8a3537dba81fda9e04c6ef21ab291525e0dd3c3e29501  ./cuentiva-desktop-linux-x64-v0.3.2.tar.gz
+95cfeeac40089379b9f504e9c9abe39a178e97ee2a947ca9ace8b99b260a5bd7  ./cuentiva-desktop-windows-x64-v0.3.2.zip
+df379659f0cbab61df098132a4130d3e0fab2d7bd7b399240c598e51bda38c4d  ./cuentiva-mobile-v0.3.2.apk
 ```
 
 ---
